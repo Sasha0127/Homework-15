@@ -365,3 +365,18 @@ footer {
   gap: 14px;
   align-items: center;
 }
+/* world news section*/
+.world-news-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  margin-top: 30px;
+  gap: 30px;
+}
+.world-news-paragraph {
+  color: #202124;
+  font-family: "Bricolage Grotesque";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 27px;
+}
